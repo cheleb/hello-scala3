@@ -21,6 +21,6 @@ lazy val root = project
       "-language:experimental.captureChecking",
       "-nowarn"
     ),
-    libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test,
+    libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test,
     libraryDependencies += "dev.zio" %% "zio-json" % "1.1.3"
   )
